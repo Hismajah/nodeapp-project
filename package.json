@@ -1,0 +1,23 @@
+{
+  "name": "nodeapp-project",
+  "version": "1.0.0",
+  "description": "Node.js is a platform for building fast and scalable server applications using JavaScript. Node.js is the runtime and npm is the Package Manager for Node.js modules. Visual Studio Code has support for the JavaScript and TypeScript languages out-of-the-box as well as Node.js debugging.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hismajah/nodeapp-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hismajah/nodeapp-project/issues"
+  },
+  "homepage": "https://github.com/Hismajah/nodeapp-project#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

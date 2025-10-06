@@ -1,0 +1,21 @@
+var express = require('express');
+var app = express();
+
+app.get('/', function (req, res) {
+    res.send('{ "response": "Hello welcome to the cloud computing" }');
+});
+
+app.get('/will', function (req, res) {
+    res.send('{ "response": "Hello World" }');
+});
+app.get('/ready', function (req, res) {
+    res.send('{ "response": " hurray!, Its working fine!" }');
+});
+app.get('/millie', function (req, res) {
+    res.send('{ "response": " Great!, moving on!" }');
+});
+app.get('/set', function (req, res) {
+    res.send('{ "response": " nice!, lets go!" }');
+});
+app.listen(process.env.PORT || 3500);
+module.exports = app;
